@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ancient Scroll — Trail Writing</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=IM+Fell+English+SC&family=EB+Garamond:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="11-12.css">
+</head>
+<body>
+  <!-- Intro overlay with emoji 📜 -->
+  <div id="intro" class="overlay">
+    <div class="intro-box">
+      <div class="emoji-large">📜</div>
+      <h2>Scroll to view</h2>
+      <p>Tap / Click to open the ancient scroll</p>
+      <button id="openBtn" class="btn primary">Open Scroll</button>
+    </div>
+  </div>
+
+  <!-- Stage containing scroll -->
+  <main class="stage">
+    <section id="scroll" class="scroll closed" aria-live="polite">
+      <div class="roll roll-top" aria-hidden="true"></div>
+
+      <div class="parchment" id="parchment">
+        <!-- header is READ-ONLY in the page; edit in HTML source as requested -->
+        <div id="header" class="header" contenteditable="false" spellcheck="false">
+          11.12 Anniversary Letter ❤️🍒
+        </div>
+
+        <div class="body-wrap">
+          <div id="body" class="body-text" aria-label="Letter body"></div>
+          <span id="marker" class="marker" aria-hidden="true"></span>
+        </div>
+
+        <div id="quill" class="quill" aria-hidden="true" title="Quill pen"></div>
+
+        <div class="emoji-left">🍒</div>
+        <div class="emoji-right">🍟</div>
+
+        <!-- torn decorative shapes -->
+        <div class="torn top-torn"></div>
+        <div class="torn bottom-torn"></div>
+      </div>
+
+      <div class="roll roll-bottom" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <!-- Finish / Close controls -->
+  <div class="controls">
+    <button id="finishBtn" class="btn">Finish</button>
+    <button id="closeBtn" class="btn">Roll Closed</button>
+  </div>
+
+  <script src="11-12.js"></script>
+</body>
+</html>
